@@ -1,5 +1,5 @@
 # ai_start
-荒学习github_爬爬虾(AI时代必要的理解和学习)
+荒学习github_爬爬虾(AI时代必要的理解和学习)-分支尝试
 1. 课程综述
 2. 什么是Git / Github
 3. 国内畅联Github
